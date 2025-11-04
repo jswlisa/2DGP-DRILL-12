@@ -63,5 +63,7 @@ class Zombie:
     def handle_collision(self, group, other):
         if group == 'zombie:ball':
             game_world.remove_object(other)
-            self.size = self.size / 2
-
+            if self.size == 200:
+                self.size = self.size / 2
+            else:
+                game_world.remove_object(self)
