@@ -6,6 +6,7 @@ import game_framework
 
 from ball import Ball
 from state_machine import StateMachine
+import zombie
 
 
 def space_down(e): # e is space down ?
@@ -157,6 +158,7 @@ class Boy:
                 self.RUN : {space_down: self.RUN, right_up: self.IDLE, left_up: self.IDLE, right_down: self.IDLE, left_down: self.IDLE}
             }
         )
+        game_world.add_collision_pair('boy:zombie', self, None)
 
 
 
