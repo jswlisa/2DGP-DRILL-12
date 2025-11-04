@@ -76,3 +76,6 @@ class Zombie:
                 self.size = self.size / 2
             else:
                 game_world.remove_object(self)
+
+        if group == 'boy:zombie':
+            game_framework.quit()
